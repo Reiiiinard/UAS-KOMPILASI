@@ -126,7 +126,7 @@ if __name__ == "__main__":
 
 ## 4. Penjelasan Lengkap Implementasi Program
 
-### 4.1 Konstruksi Sintaksis `if-else`
+### 1 Konstruksi Sintaksis `if-else`
 
 Struktur `if-else` dipilih karena merepresentasikan tahapan kompilasi secara ideal dan jelas, mulai dari:
 
@@ -152,7 +152,7 @@ Generasi kode antara mengubah kode menjadi format **Three-Address Code (TAC)** u
 
 ---
 
-### 4.2 Pattern atau Pola Sintaks
+### 2 Pattern atau Pola Sintaks
 
 Untuk memeriksa keabsahan struktur `if-else` pada tahap analisis sintaksis, didefinisikan pola baku menggunakan **Backus-Naur Form (BNF)**.
 
@@ -160,7 +160,7 @@ Berdasarkan pola BNF tersebut, sebuah struktur percabangan wajib diawali dengan 
 
 ---
 
-### 4.3 Konsep Dasar AST
+### 3 Konsep Dasar AST
 
 **Abstract Syntax Tree (AST)** atau **Pohon Sintaks Abstrak** adalah representasi struktur pohon dari kode sumber (*source code*) yang ditulis dalam suatu bahasa pemrograman.
 
@@ -170,7 +170,7 @@ Dalam program simulasi berbasis Python yang dibuat, AST digunakan untuk menyimul
 
 ---
 
-### 4.4 Struktur Kelas Node
+### 4 Struktur Kelas Node
 
 Program menggunakan pendekatan berbasis objek atau **Object-Oriented Programming (OOP)** dengan mendefinisikan beberapa kelas untuk membentuk struktur node atau simpul pada pohon.
 
@@ -200,7 +200,7 @@ Fungsi `__repr__` yang didefinisikan pada masing-masing kelas turunan berfungsi 
 
 ## 5. Algoritma Fungsi Utama
 
-### 5.1 Fungsi `print_tree(node, level, prefix)`
+### 1 Fungsi `print_tree(node, level, prefix)`
 
 Fungsi ini bertugas untuk melakukan visualisasi struktur pohon AST ke dalam konsol atau terminal secara rekursif.
 
@@ -210,7 +210,7 @@ Jika fungsi mendeteksi `BinOpNode`, program akan mencetak operatornya terlebih d
 
 ---
 
-### 5.2 Fungsi `evaluate(node)`
+### 2 Fungsi `evaluate(node)`
 
 Fungsi ini bertugas sebagai interpreter mini yang mengevaluasi nilai matematika dari pohon AST secara rekursif.
 
